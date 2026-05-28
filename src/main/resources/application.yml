@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: iot-gateway
+
+influxdb:
+  url: http://localhost:8086
+  token: your-token-here
+  org: factory
+  bucket: industrial-data
+  bucket-log: gateway-logs
+
+logging:
+  level:
+    com.factory.iotgateway: INFO
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
